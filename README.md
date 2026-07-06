@@ -446,32 +446,6 @@ pabot --processes 4 --testlevelsplit tests/
 
 ---
 
-# 21. Improvements & Missing Topics
-
-Topics to learn next
-
-- Resource Files
-- Python Variable Files
-- IF / ELSE
-- WHILE
-- TRY / EXCEPT
-- BREAK / CONTINUE
-- Assertions
-- Screenshots
-- Alerts
-- Frames
-- Windows
-- Navigation
-- Mouse Actions
-- Keyboard Actions
-- Tables
-- File Upload
-- Execute JavaScript
-- Debugging
-- Listener
-- Enterprise Framework Structure
-
----
 
 # 22. Best Practices
 
@@ -487,4 +461,270 @@ Topics to learn next
 - Avoid Duplicate Locators
 - Use `name=username` instead of `name:username`
 - Use `VAR    ${variable}` (without quotes)
+
+
+---
+
+# 23. Resource Files
+
+Resource files help reuse keywords and variables across multiple test suites.
+
+```robot
+*** Settings ***
+Resource    ../resources/common.robot
+```
+
+**Example**
+
+```robot
+# common.robot
+*** Keywords ***
+Open Login Page
+    Open Browser    https://google.com    chrome
+```
+
+---
+
+# 24. Python Variable Files
+
+Store variables in a Python file.
+
+```python
+URL = "https://google.com"
+BROWSER = "chrome"
+```
+
+Import:
+
+```robot
+*** Settings ***
+Variables    variables.py
+```
+
+Use:
+
+```robot
+Open Browser    ${URL}    ${BROWSER}
+```
+
+---
+
+# 25. IF / ELSE
+
+```robot
+IF    ${status} == "PASS"
+    Log    Test Passed
+ELSE
+    Log    Test Failed
+END
+```
+
+---
+
+# 26. WHILE
+
+```robot
+VAR    ${count}    1
+
+WHILE    ${count} < 5
+    Log To Console    ${count}
+    ${count}=    Evaluate    ${count}+1
+END
+```
+
+---
+
+# 27. TRY / EXCEPT
+
+```robot
+TRY
+    Click Button    id=submit
+EXCEPT
+    Log    Submit button not found
+END
+```
+
+---
+
+# 28. BREAK / CONTINUE
+
+```robot
+FOR    ${i}    IN RANGE    1    10
+    IF    ${i} == 5
+        BREAK
+    END
+    Log    ${i}
+END
+```
+
+```robot
+FOR    ${i}    IN RANGE    1    5
+    IF    ${i} == 3
+        CONTINUE
+    END
+    Log    ${i}
+END
+```
+
+---
+
+# 29. Assertions
+
+```robot
+Title Should Be    Google
+Page Should Contain    Gmail
+Element Should Be Visible    name=q
+Location Should Contain    google
+Checkbox Should Be Selected    id=remember
+```
+
+---
+
+# 30. Screenshots
+
+```robot
+Capture Page Screenshot
+Capture Element Screenshot    name=q
+```
+
+---
+
+# 31. Alerts
+
+```robot
+Alert Should Be Present
+Handle Alert
+```
+
+---
+
+# 32. Frames
+
+```robot
+Select Frame    index=0
+Input Text    name=username    Admin
+Unselect Frame
+```
+
+---
+
+# 33. Windows
+
+```robot
+${handles}    Get Window Handles
+Switch Window    NEW
+Close Window
+```
+
+---
+
+# 34. Navigation
+
+```robot
+Go To    https://bing.com
+Go Back
+Reload Page
+Get Location
+```
+
+---
+
+# 35. Mouse Actions
+
+```robot
+Double Click Element    id=button
+Open Context Menu    id=image
+Drag And Drop    id=source    id=target
+```
+
+---
+
+# 36. Keyboard Actions
+
+```robot
+Press Keys    name=q    ENTER
+Key Down    CTRL
+Key Up    CTRL
+```
+
+---
+
+# 37. Tables
+
+```robot
+Table Cell Should Contain    id=customers    2    3    John
+Table Column Should Contain    id=customers    2    Germany
+```
+
+---
+
+# 38. File Upload
+
+```robot
+Choose File    id=fileUpload    C:/Users/Nithin/Documents/file.txt
+```
+
+---
+
+# 39. Execute JavaScript
+
+```robot
+Execute JavaScript    window.scrollTo(0,document.body.scrollHeight)
+```
+
+---
+
+# 40. Debugging
+
+Useful keywords:
+
+```robot
+Log Variables
+Log Source
+Pause Execution
+```
+
+---
+
+# 41. Listener
+
+Custom listeners execute code during test execution.
+
+Run:
+
+```bash
+robot --listener listener.py tests/
+```
+
+---
+
+# 42. Enterprise Framework Structure
+
+```text
+RobotFrameworkProject/
+│
+├── tests/
+├── resources/
+├── pageObjects/
+├── libraries/
+├── variables/
+├── reports/
+├── screenshots/
+├── logs/
+├── data/
+├── requirements.txt
+└── README.md
+```
+
+Purpose:
+
+- **tests/** → Test suites
+- **resources/** → Reusable keywords
+- **pageObjects/** → Locators
+- **libraries/** → Custom Python libraries
+- **variables/** → Python variable files
+- **reports/** → output.xml, log.html, report.html
+- **screenshots/** → Failure screenshots
+- **logs/** → Execution logs
+- **data/** → Test data (CSV, JSON, Excel)
 
