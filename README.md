@@ -444,24 +444,6 @@ pabot --processes 3 --outputdir Results Testcase/Basic/login*.robot
 pabot --processes 4 --testlevelsplit tests/
 ```
 
----
-
-
-# 22. Best Practices
-
-- Use Page Object Model
-- Use Resource Files
-- Use Variables
-- Keep Keywords Reusable
-- Prefer Explicit Waits
-- Avoid Sleep
-- One Assertion Per Test
-- Close Browser in Teardown
-- Tag Test Cases
-- Avoid Duplicate Locators
-- Use `name=username` instead of `name:username`
-- Use `VAR    ${variable}` (without quotes)
-
 
 ---
 
@@ -728,3 +710,20 @@ Purpose:
 - **logs/** → Execution logs
 - **data/** → Test data (CSV, JSON, Excel)
 
+---
+
+
+# 43. Best Practices
+
+- Use Page Object Model
+- Use Resource Files
+- Use Variables
+- Keep Keywords Reusable
+- Prefer Explicit Waits
+- Avoid Sleep
+- One Assertion Per Test
+- Close Browser in Teardown
+- Tag Test Cases
+- Avoid Duplicate Locators
+- Use `name=username` instead of `name:username`
+- Use `VAR    ${variable}` (without quotes)
