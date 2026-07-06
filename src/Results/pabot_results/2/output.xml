@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.10.11 on win32)" generated="2026-07-06T21:17:45.346418" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Login Resource With Pom" source="C:\source\Robotframework-playground\src\Testcase\Basic\login_resource_with_pom.robot">
+<test id="s1-s1-t1" name="TC1 Login verification using POM" line="12">
+<kw name="Open login browser" owner="login_pom_resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-07-06T21:17:46.257895" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${site_url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-07-06T21:17:46.257895" elapsed="7.784297"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-07-06T21:17:54.043194" elapsed="0.207099"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>10</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-07-06T21:17:54.250293" elapsed="0.011055"/>
+</kw>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<status status="PASS" start="2026-07-06T21:17:46.254893" elapsed="8.006455"/>
+</kw>
+<kw name="Enter Username" owner="login_pom_resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-07-06T21:17:54.266859" level="INFO">Typing text 'Admin' into text field 'name:username'.</msg>
+<arg>${input_name}</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-06T21:17:54.264344" elapsed="1.294387"/>
+</kw>
+<arg>Admin</arg>
+<status status="PASS" start="2026-07-06T21:17:54.263347" elapsed="1.295384"/>
+</kw>
+<kw name="Enter Password" owner="login_pom_resource">
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-07-06T21:17:55.562732" level="INFO">Typing password into text field 'name:password'.</msg>
+<msg time="2026-07-06T21:17:55.672960" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${input_pass}</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-06T21:17:55.560733" elapsed="0.281342"/>
+</kw>
+<arg>admin123</arg>
+<status status="PASS" start="2026-07-06T21:17:55.559732" elapsed="0.283366"/>
+</kw>
+<kw name="Click LogIn" owner="login_pom_resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-07-06T21:17:55.845081" level="INFO">Clicking button 'xpath://button[normalize-space()='Login']'.</msg>
+<arg>${login_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-06T21:17:55.844084" elapsed="0.197591"/>
+</kw>
+<status status="PASS" start="2026-07-06T21:17:55.843098" elapsed="0.198577"/>
+</kw>
+<kw name="Verify Login Succesfull" owner="login_pom_resource">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-07-06T21:17:57.876298" level="INFO">Current page contains text 'Dashboard'.</msg>
+<arg>Dashboard</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-07-06T21:17:56.043673" elapsed="1.833624"/>
+</kw>
+<status status="PASS" start="2026-07-06T21:17:56.042672" elapsed="1.834625"/>
+</kw>
+<kw name="Close Login Browser" owner="login_pom_resource">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-07-06T21:18:02.886296" level="INFO">Slept 5 seconds.</msg>
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-07-06T21:17:57.879298" elapsed="5.007807"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-07-06T21:18:02.887762" elapsed="2.527711"/>
+</kw>
+<status status="PASS" start="2026-07-06T21:17:57.878299" elapsed="7.538170"/>
+</kw>
+<status status="PASS" start="2026-07-06T21:17:46.252895" elapsed="19.163574"/>
+</test>
+<status status="PASS" start="2026-07-06T21:17:45.449917" elapsed="19.968543"/>
+</suite>
+<status status="PASS" start="2026-07-06T21:17:45.350418" elapsed="20.070043"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Login Resource With Pom" id="s1-s1" pass="1" fail="0" skip="0">Suites.Login Resource With Pom</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

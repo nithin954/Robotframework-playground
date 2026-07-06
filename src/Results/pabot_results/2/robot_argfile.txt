@@ -1,0 +1,19 @@
+--name Suites
+--suite Suites.Login Resource With Pom
+--variable CALLER_ID:ad5005dcf0644d00a0f61016950a9296
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:2
+--variable PABOTISLASTEXECUTIONINPOOL:1
+--variable PABOTNUMBEROFPROCESSES:3
+--variable PABOTQUEUEINDEX:2
+--variable PABOTLASTLEVEL:
+--outputdir Results/pabot_results\2
+--output output.xml
+--log NONE
+--report NONE
+--xunit NONE
+--consolecolors off
+--consolemarkers off
+Testcase/Basic/login.robot
+Testcase/Basic/login_pom.robot
+Testcase/Basic/login_resource_with_pom.robot

@@ -1,0 +1,7 @@
+datasources:73ec8e55d3f6674eb91f7f33372775972045b440
+commandlineoptions:9f8598a690c7367accf83ead504756ddd374acc9
+suitesfrom:no-suites-from-option
+file:95c850a3f9fa4ff05c4dae5a6231ffe7e8b5c453
+--suite Suites.Login
+--suite Suites.Login Pom
+--suite Suites.Login Resource With Pom

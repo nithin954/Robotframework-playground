@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.10.11 on win32)" generated="2026-07-06T21:17:45.345426" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Login" source="C:\source\Robotframework-playground\src\Testcase\Basic\login.robot">
+<test id="s1-s1-t1" name="Open Google" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-07-06T21:17:46.254893" level="INFO">Opening browser 'chrome' to base url 'https://www.google.com'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-07-06T21:17:46.253888" elapsed="3.822206"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-07-06T21:17:50.077097" elapsed="0.255632"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-07-06T21:17:50.397141" level="INFO">Page title is 'Google'.</msg>
+<arg>Google</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-07-06T21:17:50.333727" elapsed="0.063414"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-07-06T21:17:50.398147" elapsed="3.345052"/>
+</kw>
+<status status="PASS" start="2026-07-06T21:17:46.249873" elapsed="7.494324"/>
+</test>
+<status status="PASS" start="2026-07-06T21:17:45.454916" elapsed="8.291278"/>
+</suite>
+<status status="PASS" start="2026-07-06T21:17:45.350418" elapsed="8.399778"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Login" id="s1-s1" pass="1" fail="0" skip="0">Suites.Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
